@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Participation 9 - Exercise 2</title>
+</head>
+<body>
+    <h2>Sample Form</h2>
+    <form>
+        <fieldset>
+            <legend>Your Details:</legend>
+            <p>
+                <label for="name">Name:</label>
+                <input id="name" name="name" type="text" />
+            </p>
+            <p>
+                <label for="email">Email:</label>
+                <input id="email" name="email" type="email" required />
+            </p>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Your Feedback:</legend>
+            <p>
+                <label for="rating">Rate us on a scale of 1 to 10:</label>
+                <input id="rating" name="rating" type="range" min="1" max="10" />
+            </p>
+            <p>
+                Would you visit again?
+                <br>
+                <input type="radio" id="yes" name="visit" value="yes" />
+                <label for="yes">Yes</label>
+                <input type="radio" id="no" name="visit" value="no" />
+                <label for="no">No</label>
+                <input type="radio" id="maybe" name="visit" value="maybe" />
+                <label for="maybe">Maybe</label>
+            </p>
+            <p>
+                <label for="comments">Comments:</label>
+                <br>
+                <textarea id="comments" name="comments" rows="4" cols="40"></textarea>
+            </p>
+            <p>
+                <input id="updates" name="updates" type="checkbox" />
+                <label for="updates">Sign me up for email updates</label>
+            </p>
+            <button type="submit">Submit review</button>
+        </fieldset>
+    </form>
+</body>
+</html>

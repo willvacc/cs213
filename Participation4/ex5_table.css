@@ -1,0 +1,28 @@
+table {
+    font-family: Arial, Helvetica, sans-serif;
+    width: 750px;
+    border: 1px solid #000000;
+    color: #1a4fd6;
+    background-color: #ffffff;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #a9c9e0;
+}
+
+tr:nth-child(even) {
+    background-color: #bfdceb;
+}
+
+.money {
+    text-align: right; /* wins over th's left align because a class beats an element selector */
+}
+
+th {
+    text-transform: uppercase;
+    text-align: left;
+    border-top: 3px solid #4a90d9;
+    border-bottom: 3px solid #4a90d9;
+}

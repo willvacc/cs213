@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 4</title>
+</head>
+<body>
+<h1>Exercise 4</h1>
+<p>Open console to see output!</p>
+
+<script>
+    function extractChars(str, count) {
+        let result = "";
+        for (let i = 0; i < count && i < str.length; i++) {
+            result += str[i];
+        }
+        return result;
+    }
+
+    let str = prompt("Enter a string:");
+    let count = Number(prompt("Enter the number of characters to extract:"));
+
+    let extracted = extractChars(str, count);
+    console.log(`The extracted string is "${extracted}"`);
+</script>
+</body>
+</html>

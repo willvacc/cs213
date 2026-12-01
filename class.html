@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Replace the List</title>
+    </head>
+    <body>
+    <ul id="names">
+    </ul>
+
+    <script>
+        const names = document.getElementById("names");
+
+        if (names.getElementsByTagName("li").length === 0) {
+            const message = document.createElement("p");
+            message.textContent = "No names yet";
+            names.replaceWith(message);
+        }
+    </script>
+    </body>
+</html>

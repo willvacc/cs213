@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Exercise 1</title>
+  </head>
+  <body>
+    <h2>Another example of form input and an event</h2>
+
+    <form>
+      <label for="first">First Number:</label>
+      <input type="text" id="first" />
+      <br /><br />
+
+      <label for="second">Second Number:</label>
+      <input type="text" id="second" />
+      <br /><br />
+
+      <button type="button" onclick="multiply()">Multiply</button>
+      <button type="button" onclick="divide()">Divide</button>
+    </form>
+
+    <p>Multiplication</p>
+    <p id="multResult"></p>
+    <p>Division</p>
+    <p id="divResult"></p>
+
+    <script src="ex1.js"></script>
+  </body>
+</html>

@@ -1,0 +1,107 @@
+/* pg layout */
+body {
+  font-family: Arial, sans-serif;
+  background-color: rgb(238, 241, 245);
+  color: rgb(40, 40, 40);
+  padding: 20px;
+}
+
+h1 {
+  color: rgb(30, 60, 110);
+}
+
+.exercise {
+  max-width: 700px;
+  background-color: white;
+  border: 1px solid rgb(200, 205, 215);
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 25px;
+}
+
+h2 {
+  color: rgb(30, 60, 110);
+  margin-top: 0;
+}
+
+/* inputs + buttons */
+input,
+select {
+  padding: 6px;
+  font-size: 14px;
+  border: 1px solid rgb(170, 170, 170);
+  border-radius: 4px;
+}
+
+input {
+  width: 250px;
+}
+
+button {
+  padding: 6px 12px;
+  font-size: 14px;
+  background-color: rgb(30, 90, 160);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: rgb(20, 60, 110);
+}
+
+.error {
+  color: red;
+  font-weight: bold;
+}
+
+/* to do list */
+li {
+  margin-bottom: 8px;
+}
+
+.label {
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 2px 8px;
+  border-radius: 4px;
+  margin-right: 8px;
+}
+
+.High .label {
+  background-color: rgb(200, 40, 40);
+}
+
+.Medium .label {
+  background-color: rgb(230, 120, 20);
+}
+
+.Low .label {
+  background-color: rgb(40, 140, 60);
+}
+
+.task-text {
+  cursor: pointer;
+}
+
+.done .task-text {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.delete {
+  margin-left: 8px;
+  padding: 2px 8px;
+  font-size: 12px;
+  background-color: rgb(120, 120, 120);
+}
+
+/* theme picker */
+#preview {
+  border: 1px solid rgb(170, 170, 170);
+  border-radius: 4px;
+  padding: 15px;
+  margin-top: 15px;
+}

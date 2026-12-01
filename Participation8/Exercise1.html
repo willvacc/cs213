@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 1</title>
+</head>
+<body>
+<h1>Exercise 1</h1>
+<p>Open console to see output!</p>
+
+<script>
+    let numbers = [4, 9, 7, 2, 1, 8];
+
+    console.log(`The original array is [${numbers.join(",")}]`);
+
+    for(let i = 0; i < numbers.length; i++) {
+        if (numbers[i] % 2 !== 0) {
+            numbers[i] = numbers[i] * 2;
+        }
+    }
+
+    console.log(`The updated array is [${numbers.join(",")}]`);
+</script>
+</body>
+</html>

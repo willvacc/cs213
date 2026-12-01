@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Assignment 6</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Assignment 6: JavaScript Strings, the DOM, and Events</h1>
+
+    <!-- Priority To Do List -->
+    <section class="exercise">
+      <h2>#1 My To-Do List</h2>
+
+      <input type="text" id="taskInput" placeholder="Enter a task" />
+      <select id="prioritySelect">
+        <option value="High">High</option>
+        <option value="Medium" selected>Medium</option>
+        <option value="Low">Low</option>
+      </select>
+      <button type="button" id="addTask">Add Task</button>
+
+      <p id="taskError" class="error"></p>
+      <ul id="taskList"></ul>
+      <p id="taskCount"></p>
+    </section>
+
+    <!-- Text Analyzer -->
+    <section class="exercise">
+      <h2>#2 Text Analyzer</h2>
+      <p>Enter a word or sentence:</p>
+
+      <input type="text" id="textInput" />
+      <button type="button" id="analyzeButton">Analyze</button>
+
+      <p id="analyzeError" class="error"></p>
+
+      <div id="results" hidden>
+        <p><strong>Characters:</strong> <span id="charCount"></span></p>
+        <p><strong>Words:</strong> <span id="wordCount"></span></p>
+        <p><strong>Vowels:</strong> <span id="vowelCount"></span></p>
+        <p><strong>Longest Word:</strong> <span id="longestWord"></span></p>
+        <p><strong>Most Common Letter:</strong> <span id="commonLetter"></span></p>
+        <p><strong>Each Word Reversed:</strong> <span id="reversedWords"></span></p>
+        <p><strong>Palindrome:</strong> <span id="palindrome"></span></p>
+      </div>
+    </section>
+
+    <!-- Theme Picker -->
+    <section class="exercise">
+      <h2>#3 Theme Picker</h2>
+
+      <label for="themeSelect">Choose a theme:</label>
+      <select id="themeSelect"></select>
+      <button type="button" id="randomTheme">Random Theme</button>
+
+      <div id="preview">No theme selected.</div>
+      <p id="themeMessage"></p>
+    </section>
+
+    <script src="assignment6.js"></script>
+  </body>
+</html>

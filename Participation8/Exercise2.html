@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 2</title>
+</head>
+<body>
+<h1>Exercise 2</h1>
+<p>Open console to see output!</p>
+
+<script>
+    function formatNumber(num, places) {
+        return num.toFixed(places);
+    }
+
+    let num = Number(prompt("Enter a number:"));
+    let places = Number(prompt("Enter number of decimal places:"));
+
+    let result = formatNumber(num, places);
+    console.log(`The number ${num} with ${places} places is ${result}`);
+</script>
+</body>
+</html>

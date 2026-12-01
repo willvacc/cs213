@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 3</title>
+</head>
+<body>
+<h1>Exercise 3</h1>
+<p>Open console to see output!</p>
+
+<script>
+    const randomNumber = Math.floor(Math.random() * 100) + 1;
+    let guess = 0;
+
+    while (guess !== randomNumber) {
+        guess = Number(prompt("Guess a number between 1 and 100:"));
+        console.log(`Guess a number between 1 and 100: ${guess}`);
+
+        if (guess < randomNumber) {
+            console.log("Your guess is too low");
+        } else if (guess > randomNumber) {
+            console.log("Your guess is too high");
+        } else {
+            console.log("Your guess is correct");
+        }
+    }
+</script>
+</body>
+</html>

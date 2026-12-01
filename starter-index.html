@@ -1,0 +1,11 @@
+<h1>hi</h1>
+
+/* Targets <img> tags that are completely missing the alt attribute */
+img:not([alt]) {
+opacity: 0.5;
+}
+
+/* OPTIONAL: Targets <img> tags where alt exists but is empty (e.g., alt="") */
+img[alt=""] {
+opacity: 0.5;
+}

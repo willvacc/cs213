@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Exercise 2</title>
+  </head>
+  <body>
+    <h2>Select a cake type from the list.</h2>
+    <p>When you select a cake flavor, the price of your cake will be displayed.</p>
+
+    <select id="flavor" onchange="showPrice()">
+      <option value="">Select cake flavor</option>
+      <option value="Chocolate">Chocolate</option>
+      <option value="Vanilla">Vanilla</option>
+      <option value="Mocha">Mocha</option>
+    </select>
+
+    <p id="selected"></p>
+    <p id="price"></p>
+
+    <script src="ex2.js"></script>
+  </body>
+</html>

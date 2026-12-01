@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Participation 7</title>
+    <style>
+        body {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 16px;
+            font-family: sans-serif;
+            background-color: white;
+        }
+
+        .card {
+            margin-bottom: 16px;
+            padding: 0 16px;
+            border: 4px solid lightgray;
+            border-radius: 8px;
+            background-color: white;
+        }
+    </style>
+</head>
+<body>
+<h1>Participation 7: Basic JavaScript</h1>
+
+<section class="card">
+    <h2>Rectangle</h2>
+    <p>
+        <label for="width">How wide is the rectangle?</label>
+        <input id="width" type="number" value="10" oninput="showRectangle()" />
+    </p>
+    <p>
+        <label for="length">How long is the rectangle?</label>
+        <input id="length" type="number" value="5" oninput="showRectangle()" />
+    </p>
+    <p id="perimeter"></p>
+    <p id="area"></p>
+</section>
+
+<section class="card">
+    <h2>Circle</h2>
+    <p>
+        <label for="radius">What is the radius?</label>
+        <input id="radius" type="number" value="7.5" oninput="showCircle()" />
+    </p>
+    <p id="circumference"></p>
+    <p id="circle-area"></p>
+</section>
+
+<section class="card">
+    <h2>Subtract</h2>
+    <p>
+        <label for="first">Enter the first number:</label>
+        <input id="first" type="number" value="25" oninput="showDifference()" />
+    </p>
+    <p>
+        <label for="second">Enter the second number:</label>
+        <input id="second" type="number" value="12" oninput="showDifference()" />
+    </p>
+    <p id="difference"></p>
+</section>
+
+<section class="card">
+    <h2>Sales Tax</h2>
+    <p>
+        <label for="items">Enter the number of items:</label>
+        <input id="items" type="number" value="10" oninput="showTotal()" />
+    </p>
+    <p>
+        <label for="price">Enter the price:</label>
+        <input id="price" type="number" value="3.75" oninput="showTotal()" />
+    </p>
+    <p id="total"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
